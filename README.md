@@ -1,18 +1,17 @@
-<h1 align="center">Hi, I'm chewawiii 👋</h1>
 <p align="center">
-  Minecraft Bedrock add-on developer<br>
-  <b>SquaredCreations x DungeonsEstudio</b>
+  <img src="images/banner.png" alt="chewawiii · Minecraft Bedrock add-on developer · SquaredCreations" width="100%">
 </p>
 
----
-
-### 🧱 What I do
+### What I do
 - Build add-ons for **Minecraft Bedrock** (behavior + resource packs)
 - Gameplay scripting with **@minecraft/server** and **@minecraft/server-ui**
 - Custom blocks, items, entities, particles and models (Blockbench)
 - Translations in English and Spanish
 
-### ⚰️ My add-ons
+### Working on
+- **Epic Tombstones 2.0:** reworked scripts, Soul Ledger and grave markers.
+
+### My add-ons
 
 <table>
   <tr>
@@ -40,7 +39,7 @@
   </tr>
 </table>
 
-### 📫 Contact
+### Contact
 <p>
   <a href="https://discord.gg/kdmMNSdxjM"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://www.curseforge.com/members/squaredcreations/projects"><img src="https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white" alt="CurseForge"></a>
