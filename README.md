@@ -1,12 +1,7 @@
 <h1 align="center">Hi, I'm chewawiii 👋</h1>
 <p align="center">
-  Minecraft Bedrock add-on developer · <b>SquaredCreations x DungeonsEstudio</b><br>
-  <i>Desarrollador de addons para Minecraft Bedrock</i>
-</p>
-
-<p align="center">
-  <a href="https://discord.gg/kdmMNSdxjM"><img src="https://img.shields.io/discord/1011444747631591465?label=Discord&logo=discord&style=for-the-badge&color=5865F2" alt="Discord"></a>
-  <a href="https://www.curseforge.com/minecraft-bedrock/addons/epic-tombstones"><img src="https://img.shields.io/curseforge/dt/1575907?label=Epic%20Tombstones%20downloads&logo=curseforge&style=for-the-badge&color=F16436" alt="CurseForge downloads"></a>
+  Minecraft Bedrock add-on developer<br>
+  <b>SquaredCreations x DungeonsEstudio</b>
 </p>
 
 ---
@@ -17,20 +12,38 @@
 - Custom blocks, items, entities, particles and models (Blockbench)
 - Translations in English and Spanish
 
-### ⚰️ Projects
-| Add-on | What it is | Links |
-|---|---|---|
-| **Epic Tombstones** | When you die, a tombstone keeps your items and XP until you come back. Protection, curses for intruders, tomb tracker and admin tools. | [GitHub](https://github.com/chewawiii/Epic-Tombstones) · [CurseForge](https://www.curseforge.com/minecraft-bedrock/addons/epic-tombstones) |
-| **Tonalli** | Minecraft Bedrock add-on by DungeonsEstudio. | [GitHub](https://github.com/DungeonsEstudio/Tonalli) · [CurseForge](https://www.curseforge.com/minecraft-bedrock/addons/tonalli) |
-| **Architectual Blocks** | New building blocks for Minecraft Bedrock, by DungeonsEstudio. | [GitHub](https://github.com/DungeonsEstudio/ArchitectualBlocks) · [CurseForge](https://www.curseforge.com/minecraft-bedrock/addons/architectual-blocks) |
+### ⚰️ My add-ons
 
-### 🛠️ Tools
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
-![Minecraft](https://img.shields.io/badge/Minecraft%20Bedrock-62B47A?style=flat-square&logo=minecraft&logoColor=white)
-![Blockbench](https://img.shields.io/badge/Blockbench-1E93D9?style=flat-square)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://www.curseforge.com/minecraft-bedrock/addons/epic-tombstones"><img src="images/epic-tombstones.png" alt="Epic Tombstones" width="100%"></a>
+      <h3>Epic Tombstones</h3>
+      <p>When you die, a tombstone keeps your items and XP until you come back. Protection, curses for intruders, a soul ledger to track your graves and admin tools.</p>
+      <a href="https://www.curseforge.com/minecraft-bedrock/addons/epic-tombstones"><img src="https://img.shields.io/curseforge/dt/1575907?label=downloads&logo=curseforge&style=flat-square&color=F16436" alt="Downloads"></a><br>
+      <a href="https://www.curseforge.com/minecraft-bedrock/addons/epic-tombstones">CurseForge</a> · <a href="https://github.com/chewawiii/Epic-Tombstones">GitHub</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://www.curseforge.com/minecraft-bedrock/addons/tonalli"><img src="images/tonalli.png" alt="Tonalli" width="100%"></a>
+      <h3>Tonalli</h3>
+      <p>Made for the Minecraft ModJam 2026 and inspired by Mexica mythology. Ancient temples, sacred places, relics, new gear, traditional foods and mythical enemies, in the war between the Sun and the Night.</p>
+      <a href="https://www.curseforge.com/minecraft-bedrock/addons/tonalli"><img src="https://img.shields.io/curseforge/dt/1639546?label=downloads&logo=curseforge&style=flat-square&color=F16436" alt="Downloads"></a><br>
+      <a href="https://www.curseforge.com/minecraft-bedrock/addons/tonalli">CurseForge</a> · <a href="https://github.com/DungeonsEstudio/Tonalli">GitHub</a>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://www.curseforge.com/minecraft-bedrock/addons/architectual-blocks"><img src="images/architectual-blocks.png" alt="Architectual Blocks" width="100%"></a>
+      <h3>Architectual Blocks</h3>
+      <p>New building blocks for 16 base materials: detailed bricks, polished and smooth blocks and pillars, all crafted in the Stonecutter without changing survival.</p>
+      <a href="https://www.curseforge.com/minecraft-bedrock/addons/architectual-blocks"><img src="https://img.shields.io/curseforge/dt/1297002?label=downloads&logo=curseforge&style=flat-square&color=F16436" alt="Downloads"></a><br>
+      <a href="https://www.curseforge.com/minecraft-bedrock/addons/architectual-blocks">CurseForge</a> · <a href="https://github.com/DungeonsEstudio/ArchitectualBlocks">GitHub</a>
+    </td>
+  </tr>
+</table>
 
 ### 📫 Contact
-Join the **[Discord](https://discord.gg/kdmMNSdxjM)** for support, bug reports and news.
+<p>
+  <a href="https://discord.gg/kdmMNSdxjM"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.curseforge.com/members/squaredcreations/projects"><img src="https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white" alt="CurseForge"></a>
+</p>
 
+Join the **Discord** for support, bug reports and news.
