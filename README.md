@@ -5,11 +5,7 @@
 ### What I do
 - Build add-ons for **Minecraft Bedrock** (behavior + resource packs)
 - Gameplay scripting with **@minecraft/server** and **@minecraft/server-ui**
-- Custom blocks, items, entities, particles and models (Blockbench)
-- Translations in English and Spanish
-
-### Working on
-- **Epic Tombstones 2.0:** reworked scripts, Soul Ledger and grave markers.
+- Custom blocks, items, entities
 
 ### Add-ons where I work
 
