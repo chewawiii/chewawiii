@@ -5,7 +5,7 @@
 ### What I do
 - Build add-ons for **Minecraft Bedrock** (behavior + resource packs)
 - Gameplay scripting with **@minecraft/server** and **@minecraft/server-ui**
-- Custom blocks, items, entities
+- Custom blocks, items, entities, scripts
 
 ### Add-ons where I work
 
